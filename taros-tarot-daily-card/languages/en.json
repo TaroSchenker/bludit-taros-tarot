@@ -1,0 +1,6 @@
+{
+  "plugin-data": {
+    "name": "Daily Tarot Card",
+    "description": "Displays an offline 78-card Rider-Waite-Smith daily tarot card widget in your Bludit sidebar with upright and reversed meanings and optional random shuffle. Works 100% locally with zero external API requests."
+  }
+}
